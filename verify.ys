@@ -1,0 +1,6 @@
+read_verilog -sv main.v count_div2.v count_par.v coder_light.v coder.v traffic_fsm.v verify.sv
+prep -top verify -flatten
+memory_map
+opt
+sat -seq 130 -set reset 0 -set-at 1 reset 1 -set-at 96 reset 1 -prove-skip 1 -prove ok 1 -verify
+
