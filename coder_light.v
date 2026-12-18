@@ -1,34 +1,11 @@
 `timescale 1ns/1ps
-module light_symbol
-(
-    input  wire [3:0] data,
-    output wire [6:0] seg
+module coder_light (
+    input wire [2:0] car,
+    input wire turn, walk,
+    output wire [6:0] hex5, hex1, hex0
 );
-
-    reg [6:0] code;
-    assign seg = code;
-
-    always @(*)
-    begin
-        case (data)
-            4'd0:    code = 7'b1111111; // _
-            4'd1:    code = 7'b0101111; // r
-            4'd2:    code = 7'b0010001; // Y
-            4'd3:    code = 7'b0000010; // G
-            4'd4:    code = 7'b0001100; // P
-            default: code = 7'b1111111; // _
-        endcase
-    end
-
-endmodule
-
-module coder_light(
-    input wire [1:0] state,
-    output wire [6:0] hex5, hex2, hex1, hex0
-);
-    localparam OFF=4'd0, R=4'd1, Y=4'd2, G=4'd3, P=4'd4;
-    light_symbol dec5 (.data(state == 0 ? G : R), .seg(hex5));
-    light_symbol dec2 (.data(state == 3 ? G : R), .seg(hex2));
-    light_symbol dec1 (.data(state == 1 || state == 2 ? Y : OFF), .seg(hex1));
-    light_symbol dec0 (.data(state[1] ? P : OFF), .seg(hex0));
+    // Active low gfedcba: a = top, g = middle, d = bottom.
+    assign hex0 = {~car[1], 2'b11, ~car[0], 2'b11, ~car[2]};
+    assign hex1 = turn ? 7'b0001100 : 7'b0111111; // P or dash
+    assign hex5 = walk ? 7'b1110111 : 7'b1111110;
 endmodule

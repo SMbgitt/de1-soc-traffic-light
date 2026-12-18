@@ -1,0 +1,214 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Светофор">
+    <mxGraphModel pageWidth="827" pageHeight="1169" grid="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Res" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="Res" vertex="1">
+          <mxGeometry as="geometry" x="340" y="70" width="80" height="80" />
+        </mxCell>
+        <mxCell id="Red" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="Red" vertex="1">
+          <mxGeometry as="geometry" x="340" y="215" width="80" height="80" />
+        </mxCell>
+        <mxCell id="RedYellow" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="RedYellow" vertex="1">
+          <mxGeometry as="geometry" x="340" y="360" width="80" height="80" />
+        </mxCell>
+        <mxCell id="Turn" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="Turn" vertex="1">
+          <mxGeometry as="geometry" x="340" y="505" width="80" height="80" />
+        </mxCell>
+        <mxCell id="Green" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="Green" vertex="1">
+          <mxGeometry as="geometry" x="340" y="650" width="80" height="80" />
+        </mxCell>
+        <mxCell id="Yellow" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fontSize=14;" value="Yellow" vertex="1">
+          <mxGeometry as="geometry" x="340" y="795" width="80" height="80" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Светофор   /   Переходы по фронту clk (1 Гц)" vertex="1">
+          <mxGeometry as="geometry" x="80.0" y="8" width="640" height="20" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" target="Res" value="reset = 1 из любого состояния" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-114" y="0" />
+            <mxPoint as="sourcePoint" x="380" y="30" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="АВТОМОБИЛИ" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="74" width="222" height="20" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="ПЕШЕХОДЫ" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="74" width="222" height="20" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Красный" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="100" width="222" height="20" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Сброс, cnt = 0" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="121" width="222" height="20" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Идти можно" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="100" width="222" height="20" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="09, отсчёт остановлен" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="121" width="222" height="20" />
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" target="Res" value="reset = 1" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=1;exitY=0;entryX=1;entryY=0.5;" source="Res">
+          <mxGeometry as="geometry" relative="1" x="-0.43">
+            <mxPoint as="offset" x="0" y="-14" />
+            <Array as="points">
+              <mxPoint x="408.28" y="58" />
+              <mxPoint x="493" y="58" />
+              <mxPoint x="493" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" edge="1" target="Red" value="reset = 0" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="Res">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-70" y="0" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Красный" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="245" width="222" height="20" />
+        </mxCell>
+        <mxCell id="19" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="6 с" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="266" width="222" height="20" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Идти можно" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="245" width="222" height="20" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="9 → 4" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="266" width="222" height="20" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" target="Red" value="cnt &lt; 5" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=1;exitY=0;entryX=1;entryY=0.5;" source="Red">
+          <mxGeometry as="geometry" relative="1" x="-0.43">
+            <mxPoint as="offset" x="0" y="-14" />
+            <Array as="points">
+              <mxPoint x="408.28" y="203" />
+              <mxPoint x="493" y="203" />
+              <mxPoint x="493" y="255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" edge="1" target="RedYellow" value="cnt == 5" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="Red">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-70" y="0" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Красный + жёлтый" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="390" width="222" height="20" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="2 с" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="411" width="222" height="20" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Идти можно" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="390" width="222" height="20" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="3 → 2" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="411" width="222" height="20" />
+        </mxCell>
+        <mxCell id="28" parent="1" edge="1" target="RedYellow" value="cnt &lt; 1" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=1;exitY=0;entryX=1;entryY=0.5;" source="RedYellow">
+          <mxGeometry as="geometry" relative="1" x="-0.43">
+            <mxPoint as="offset" x="0" y="-14" />
+            <Array as="points">
+              <mxPoint x="408.28" y="348" />
+              <mxPoint x="493" y="348" />
+              <mxPoint x="493" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" parent="1" edge="1" target="Turn" value="cnt == 1" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="RedYellow">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-70" y="0" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="30" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Красный + жёлтый" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="535" width="222" height="20" />
+        </mxCell>
+        <mxCell id="31" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="1 с, поворот разрешён" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="556" width="222" height="20" />
+        </mxCell>
+        <mxCell id="32" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Идти можно" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="535" width="222" height="20" />
+        </mxCell>
+        <mxCell id="33" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="1" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="556" width="222" height="20" />
+        </mxCell>
+        <mxCell id="34" parent="1" edge="1" target="Green" value="следующий clk" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="Turn">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-70" y="0" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="35" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Зелёный" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="680" width="222" height="20" />
+        </mxCell>
+        <mxCell id="36" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="6 с, поворот разрешён" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="701" width="222" height="20" />
+        </mxCell>
+        <mxCell id="37" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Стоп" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="680" width="222" height="20" />
+        </mxCell>
+        <mxCell id="38" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="9 → 4" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="701" width="222" height="20" />
+        </mxCell>
+        <mxCell id="39" parent="1" edge="1" target="Green" value="cnt &lt; 5" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=1;exitY=0;entryX=1;entryY=0.5;" source="Green">
+          <mxGeometry as="geometry" relative="1" x="-0.43">
+            <mxPoint as="offset" x="0" y="-14" />
+            <Array as="points">
+              <mxPoint x="408.28" y="638" />
+              <mxPoint x="493" y="638" />
+              <mxPoint x="493" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" parent="1" edge="1" target="Yellow" value="cnt == 5" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="Green">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="-70" y="0" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="41" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Жёлтый" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="825" width="222" height="20" />
+        </mxCell>
+        <mxCell id="42" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="3 с" vertex="1">
+          <mxGeometry as="geometry" x="99.0" y="846" width="222" height="20" />
+        </mxCell>
+        <mxCell id="43" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="Стоп" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="825" width="222" height="20" />
+        </mxCell>
+        <mxCell id="44" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="3 → 1" vertex="1">
+          <mxGeometry as="geometry" x="509.0" y="846" width="222" height="20" />
+        </mxCell>
+        <mxCell id="45" parent="1" edge="1" target="Yellow" value="cnt &lt; 2" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=1;exitY=0;entryX=1;entryY=0.5;" source="Yellow">
+          <mxGeometry as="geometry" relative="1" x="-0.43">
+            <mxPoint as="offset" x="0" y="-14" />
+            <Array as="points">
+              <mxPoint x="408.28" y="783" />
+              <mxPoint x="493" y="783" />
+              <mxPoint x="493" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" parent="1" edge="1" target="Red" value="cnt == 2" style="edgeStyle=none;rounded=0;html=0;fontSize=14;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="Yellow">
+          <mxGeometry as="geometry" relative="1" x="-0.972">
+            <mxPoint as="offset" x="-55" y="0" />
+            <Array as="points">
+              <mxPoint x="380" y="910" />
+              <mxPoint x="80" y="910" />
+              <mxPoint x="80" y="218" />
+              <mxPoint x="315" y="218" />
+              <mxPoint x="315" y="255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="47" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="При reset = 1 из любой фазы выполняется переход в Res. При reset = 0 работает цикл." vertex="1">
+          <mxGeometry as="geometry" x="55.0" y="935" width="690" height="20" />
+        </mxCell>
+        <mxCell id="48" parent="1" style="text;align=center;verticalAlign=middle;fontSize=14;" value="При смене фазы cnt сбрасывается в 0. Время на табло указано в секундах." vertex="1">
+          <mxGeometry as="geometry" x="55.0" y="960" width="690" height="20" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

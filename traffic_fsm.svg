@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="990" viewBox="0 0 700 990">
+  <rect width="700" height="990" fill="white" />
+  <circle cx="330" cy="110" r="40" fill="white" stroke="black" />
+  <text x="330" y="114" style="text-anchor:middle;font:14px Arial,sans-serif">Res</text>
+  <circle cx="330" cy="255" r="40" fill="white" stroke="black" />
+  <text x="330" y="259" style="text-anchor:middle;font:14px Arial,sans-serif">Red</text>
+  <circle cx="330" cy="400" r="40" fill="white" stroke="black" />
+  <text x="330" y="404" style="text-anchor:middle;font:14px Arial,sans-serif">RedYellow</text>
+  <circle cx="330" cy="545" r="40" fill="white" stroke="black" />
+  <text x="330" y="549" style="text-anchor:middle;font:14px Arial,sans-serif">Turn</text>
+  <circle cx="330" cy="690" r="40" fill="white" stroke="black" />
+  <text x="330" y="694" style="text-anchor:middle;font:14px Arial,sans-serif">Green</text>
+  <circle cx="330" cy="835" r="40" fill="white" stroke="black" />
+  <text x="330" y="839" style="text-anchor:middle;font:14px Arial,sans-serif">Yellow</text>
+  <text x="350" y="22" style="text-anchor:middle;font:14px Arial,sans-serif">Светофор   /   Переходы по фронту clk (1 Гц)</text>
+  <polyline points="330,38 330,70" stroke="black" fill="none" />
+  <polygon points="330,70 333,62 330,64 327,62" />
+  <text x="216" y="55" style="text-anchor:middle;font:14px Arial,sans-serif">reset = 1 из любого состояния</text>
+  <text x="160" y="88" style="text-anchor:middle;font:14px Arial,sans-serif">АВТОМОБИЛИ</text>
+  <text x="570" y="88" style="text-anchor:middle;font:14px Arial,sans-serif">ПЕШЕХОДЫ</text>
+  <text x="160" y="114" style="text-anchor:middle;font:14px Arial,sans-serif">Красный</text>
+  <text x="160" y="135" style="text-anchor:middle;font:14px Arial,sans-serif">Сброс, cnt = 0</text>
+  <text x="570" y="114" style="text-anchor:middle;font:14px Arial,sans-serif">Идти можно</text>
+  <text x="570" y="135" style="text-anchor:middle;font:14px Arial,sans-serif">09, отсчёт остановлен</text>
+  <polyline points="358.28,81.72 358.28,58 443,58 443,110 370,110" stroke="black" fill="none" />
+  <polygon points="370,110 378,107 376,110 378,113" />
+  <text x="405" y="48" style="text-anchor:middle;font:14px Arial,sans-serif">reset = 1</text>
+  <polyline points="330,150 330,215" stroke="black" fill="none" />
+  <polygon points="330,215 333,207 330,209 327,207" />
+  <text x="260" y="187" style="text-anchor:middle;font:14px Arial,sans-serif">reset = 0</text>
+  <text x="160" y="259" style="text-anchor:middle;font:14px Arial,sans-serif">Красный</text>
+  <text x="160" y="280" style="text-anchor:middle;font:14px Arial,sans-serif">6 с</text>
+  <text x="570" y="259" style="text-anchor:middle;font:14px Arial,sans-serif">Идти можно</text>
+  <text x="570" y="280" style="text-anchor:middle;font:14px Arial,sans-serif">9 → 4</text>
+  <polyline points="358.28,226.72 358.28,203 443,203 443,255 370,255" stroke="black" fill="none" />
+  <polygon points="370,255 378,252 376,255 378,258" />
+  <text x="405" y="193" style="text-anchor:middle;font:14px Arial,sans-serif">cnt &lt; 5</text>
+  <polyline points="330,295 330,360" stroke="black" fill="none" />
+  <polygon points="330,360 333,352 330,354 327,352" />
+  <text x="260" y="332" style="text-anchor:middle;font:14px Arial,sans-serif">cnt == 5</text>
+  <text x="160" y="404" style="text-anchor:middle;font:14px Arial,sans-serif">Красный + жёлтый</text>
+  <text x="160" y="425" style="text-anchor:middle;font:14px Arial,sans-serif">2 с</text>
+  <text x="570" y="404" style="text-anchor:middle;font:14px Arial,sans-serif">Идти можно</text>
+  <text x="570" y="425" style="text-anchor:middle;font:14px Arial,sans-serif">3 → 2</text>
+  <polyline points="358.28,371.72 358.28,348 443,348 443,400 370,400" stroke="black" fill="none" />
+  <polygon points="370,400 378,397 376,400 378,403" />
+  <text x="405" y="338" style="text-anchor:middle;font:14px Arial,sans-serif">cnt &lt; 1</text>
+  <polyline points="330,440 330,505" stroke="black" fill="none" />
+  <polygon points="330,505 333,497 330,499 327,497" />
+  <text x="260" y="477" style="text-anchor:middle;font:14px Arial,sans-serif">cnt == 1</text>
+  <text x="160" y="549" style="text-anchor:middle;font:14px Arial,sans-serif">Красный + жёлтый</text>
+  <text x="160" y="570" style="text-anchor:middle;font:14px Arial,sans-serif">1 с, поворот разрешён</text>
+  <text x="570" y="549" style="text-anchor:middle;font:14px Arial,sans-serif">Идти можно</text>
+  <text x="570" y="570" style="text-anchor:middle;font:14px Arial,sans-serif">1</text>
+  <polyline points="330,585 330,650" stroke="black" fill="none" />
+  <polygon points="330,650 333,642 330,644 327,642" />
+  <text x="260" y="622" style="text-anchor:middle;font:14px Arial,sans-serif">следующий clk</text>
+  <text x="160" y="694" style="text-anchor:middle;font:14px Arial,sans-serif">Зелёный</text>
+  <text x="160" y="715" style="text-anchor:middle;font:14px Arial,sans-serif">6 с, поворот разрешён</text>
+  <text x="570" y="694" style="text-anchor:middle;font:14px Arial,sans-serif">Стоп</text>
+  <text x="570" y="715" style="text-anchor:middle;font:14px Arial,sans-serif">9 → 4</text>
+  <polyline points="358.28,661.72 358.28,638 443,638 443,690 370,690" stroke="black" fill="none" />
+  <polygon points="370,690 378,687 376,690 378,693" />
+  <text x="405" y="628" style="text-anchor:middle;font:14px Arial,sans-serif">cnt &lt; 5</text>
+  <polyline points="330,730 330,795" stroke="black" fill="none" />
+  <polygon points="330,795 333,787 330,789 327,787" />
+  <text x="260" y="767" style="text-anchor:middle;font:14px Arial,sans-serif">cnt == 5</text>
+  <text x="160" y="839" style="text-anchor:middle;font:14px Arial,sans-serif">Жёлтый</text>
+  <text x="160" y="860" style="text-anchor:middle;font:14px Arial,sans-serif">3 с</text>
+  <text x="570" y="839" style="text-anchor:middle;font:14px Arial,sans-serif">Стоп</text>
+  <text x="570" y="860" style="text-anchor:middle;font:14px Arial,sans-serif">3 → 1</text>
+  <polyline points="358.28,806.72 358.28,783 443,783 443,835 370,835" stroke="black" fill="none" />
+  <polygon points="370,835 378,832 376,835 378,838" />
+  <text x="405" y="773" style="text-anchor:middle;font:14px Arial,sans-serif">cnt &lt; 2</text>
+  <polyline points="330,875 330,910 30,910 30,218 265,218 265,255 290,255" stroke="black" fill="none" />
+  <polygon points="290,255 282,258 284,255 282,252" />
+  <text x="275" y="897" style="text-anchor:middle;font:14px Arial,sans-serif">cnt == 2</text>
+  <text x="350" y="949" style="text-anchor:middle;font:14px Arial,sans-serif">При reset = 1 из любой фазы выполняется переход в Res. При reset = 0 работает цикл.</text>
+  <text x="350" y="974" style="text-anchor:middle;font:14px Arial,sans-serif">При смене фазы cnt сбрасывается в 0. Время на табло указано в секундах.</text>
+</svg>

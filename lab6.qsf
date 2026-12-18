@@ -9,8 +9,6 @@ set_location_assignment PIN_AF14 -to clk
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
 set_location_assignment PIN_AE12 -to reset
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to reset
-set_location_assignment PIN_V16  -to clk_slow
-set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk_slow
 set_location_assignment PIN_AE26 -to hex0[0]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to hex0[0]
 set_location_assignment PIN_AE27 -to hex0[1]
@@ -97,4 +95,3 @@ set_location_assignment PIN_AA25 -to hex5[6]
 set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to hex5[6]
 set_global_assignment -name VERILOG_FILE count_div2.v
 set_global_assignment -name VERILOG_FILE coder_light.v
-set_global_assignment -name VERILOG_FILE count_par.v
