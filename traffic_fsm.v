@@ -30,88 +30,77 @@ module traffic_fsm (
     end
 
     // 2. Actions in each state (registered outputs).
-    always @(posedge clk or posedge reset)
+    always @(posedge clk)
     begin
-        if (reset)
-        begin
-            cnt <= 3'd0;
-            car <= 3'b100;
-            walk <= 1'b1;
-            turn <= 1'b0;
-            remaining <= 4'd9;
-        end
-        else
-        begin
-            case (state)
-                Res:
-                begin
+        case (state)
+            Res:
+            begin
+                cnt <= 3'd0;
+                car <= 3'b100;
+                walk <= 1'b1;
+                turn <= 1'b0;
+                remaining <= 4'd9;
+            end
+            Red:
+            begin
+                if (cnt == 3'd5)
                     cnt <= 3'd0;
-                    car <= 3'b100;
-                    walk <= 1'b1;
-                    turn <= 1'b0;
-                    remaining <= 4'd9;
-                end
-                Red:
-                begin
-                    if (cnt == 3'd5)
-                        cnt <= 3'd0;
-                    else
-                        cnt <= cnt + 3'd1;
-                    car <= 3'b100;
-                    walk <= 1'b1;
-                    turn <= 1'b0;
-                    remaining <= 4'd9 - cnt;
-                end
-                RedYellow:
-                begin
-                    if (cnt == 3'd1)
-                        cnt <= 3'd0;
-                    else
-                        cnt <= cnt + 3'd1;
-                    car <= 3'b110;
-                    walk <= 1'b1;
-                    turn <= 1'b0;
-                    remaining <= 4'd3 - cnt;
-                end
-                Turn:
-                begin
+                else
+                    cnt <= cnt + 3'd1;
+                car <= 3'b100;
+                walk <= 1'b1;
+                turn <= 1'b0;
+                remaining <= 4'd9 - cnt;
+            end
+            RedYellow:
+            begin
+                if (cnt == 3'd1)
                     cnt <= 3'd0;
-                    car <= 3'b110;
-                    walk <= 1'b1;
-                    turn <= 1'b1;
-                    remaining <= 4'd1;
-                end
-                Green:
-                begin
-                    if (cnt == 3'd5)
-                        cnt <= 3'd0;
-                    else
-                        cnt <= cnt + 3'd1;
-                    car <= 3'b001;
-                    walk <= 1'b0;
-                    turn <= 1'b1;
-                    remaining <= 4'd9 - cnt;
-                end
-                Yellow:
-                begin
-                    if (cnt == 3'd2)
-                        cnt <= 3'd0;
-                    else
-                        cnt <= cnt + 3'd1;
-                    car <= 3'b010;
-                    walk <= 1'b0;
-                    turn <= 1'b0;
-                    remaining <= 4'd3 - cnt;
-                end
-                default:
-                begin
+                else
+                    cnt <= cnt + 3'd1;
+                car <= 3'b110;
+                walk <= 1'b1;
+                turn <= 1'b0;
+                remaining <= 4'd3 - cnt;
+            end
+            Turn:
+            begin
+                cnt <= 3'd0;
+                car <= 3'b110;
+                walk <= 1'b1;
+                turn <= 1'b1;
+                remaining <= 4'd1;
+            end
+            Green:
+            begin
+                if (cnt == 3'd5)
                     cnt <= 3'd0;
-                    car <= 3'b100;
-                    walk <= 1'b0;
-                    turn <= 1'b0;
-                    remaining <= 4'd0;
-                end
-            endcase
-        end
+                else
+                    cnt <= cnt + 3'd1;
+                car <= 3'b001;
+                walk <= 1'b0;
+                turn <= 1'b1;
+                remaining <= 4'd9 - cnt;
+            end
+            Yellow:
+            begin
+                if (cnt == 3'd2)
+                    cnt <= 3'd0;
+                else
+                    cnt <= cnt + 3'd1;
+                car <= 3'b010;
+                walk <= 1'b0;
+                turn <= 1'b0;
+                remaining <= 4'd3 - cnt;
+            end
+            default:
+            begin
+                cnt <= 3'd0;
+                car <= 3'b100;
+                walk <= 1'b0;
+                turn <= 1'b0;
+                remaining <= 4'd0;
+            end
+        endcase
     end
 endmodule
